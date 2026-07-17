@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terreno em Lontras/SC — 4.000 m² | Chácara pronta pra construir</title>
+<meta name="description" content="Terreno de 4.000 m² em Lontras/SC, plano, limpo e pronto pra construir. 5 km do centro, acesso fácil, energia já instalada. R$ 180.000, aceita proposta e carro na negociação.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: #FAFAF7;
+    color: #1c2b1f;
+    max-width: 560px;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  :root {
+    --verde-1: #0d2b12;
+    --verde-2: #1f5c2e;
+    --verde-claro: #8bc63e;
+    --branco: #FAFAF7;
+    --texto: #1c2b1f;
+  }
+
+  img, video { display: block; max-width: 100%; }
+
+  /* HERO */
+  .hero {
+    position: relative;
+    height: 92vh;
+    min-height: 560px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    background: linear-gradient(rgba(13,43,18,0.25), rgba(13,43,18,0.92)), url('fotos/foto-01-vista.jpg');
+    background-size: cover;
+    background-position: center;
+    color: var(--branco);
+    padding: 40px 28px 44px;
+  }
+  .hero .marca {
+    position: absolute;
+    top: 28px;
+    left: 28px;
+    font-family: 'Bitter', serif;
+    font-weight: 800;
+    font-size: 19px;
+    letter-spacing: -0.01em;
+  }
+  .hero .marca span { color: var(--verde-claro); }
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 22px;
+  }
+  .badge {
+    background: rgba(250,250,247,0.12);
+    border: 1px solid rgba(250,250,247,0.35);
+    backdrop-filter: blur(6px);
+    padding: 9px 16px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .badge svg { flex-shrink: 0; }
+  .hero .eyebrow {
+    font-size: 14px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    color: var(--verde-claro);
+    margin-bottom: 14px;
+  }
+  .hero h1 {
+    font-family: 'Bitter', serif;
+    font-weight: 900;
+    font-size: 44px;
+    line-height: 1.03;
+    letter-spacing: -0.03em;
+    margin-bottom: 16px;
+  }
+  .hero p.sub {
+    font-size: 17px;
+    font-weight: 500;
+    color: rgba(250,250,247,0.9);
+    max-width: 440px;
+  }
+
+  /* SECOES GERAIS */
+  section { padding: 56px 28px; }
+  .eyebrow-sec {
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    color: var(--verde-2);
+    margin-bottom: 14px;
+  }
+  h2 {
+    font-family: 'Bitter', serif;
+    font-weight: 800;
+    font-size: 32px;
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+    color: var(--texto);
+    margin-bottom: 18px;
+  }
+  .regua {
+    width: 56px;
+    height: 4px;
+    background: var(--verde-claro);
+    border-radius: 2px;
+    margin-bottom: 22px;
+  }
+
+  /* VIDEO */
+  .video-section { background: var(--verde-1); color: var(--branco); }
+  .video-section .eyebrow-sec { color: var(--verde-claro); }
+  .video-section h2 { color: var(--branco); }
+  .video-section p { color: rgba(250,250,247,0.82); font-size: 16px; line-height: 1.55; margin-bottom: 26px; }
+  video {
+    width: 100%;
+    border-radius: 14px;
+    background: #000;
+  }
+
+  /* GALERIA */
+  .galeria-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 6px;
+  }
+  .galeria-grid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+  .galeria-grid a:first-child img { height: 460px; }
+  .galeria-grid a:first-child { grid-column: 1 / -1; }
+
+  /* INFO */
+  .info-section { background: var(--branco); }
+  .info-lista { display: flex; flex-direction: column; gap: 18px; margin-top: 6px; }
+  .info-item {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    padding: 18px;
+    background: #F1F3EA;
+    border-radius: 14px;
+  }
+  .info-item .icone {
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--verde-1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .info-item .icone svg { stroke: var(--verde-claro); }
+  .info-item .txt strong { display: block; font-size: 16px; font-weight: 700; margin-bottom: 3px; }
+  .info-item .txt span { font-size: 14px; color: #445146; line-height: 1.4; }
+
+  /* PRECO */
+  .preco-section {
+    background: var(--verde-claro);
+    color: var(--texto);
+    text-align: center;
+  }
+  .preco-section .eyebrow-sec { color: rgba(28,43,31,0.65); }
+  .preco-valor {
+    font-family: 'Bitter', serif;
+    font-weight: 900;
+    font-size: 52px;
+    letter-spacing: -0.03em;
+    margin: 4px 0 8px;
+  }
+  .preco-obs {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.6;
+    max-width: 380px;
+    margin: 0 auto 26px;
+  }
+
+  /* LOCALIZACAO */
+  .local-section { background: var(--branco); }
+  .mapa-frame {
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #e2e2da;
+  }
+  .mapa-frame iframe { width: 100%; height: 260px; border: 0; display: block; }
+  .endereco {
+    margin-top: 16px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #445146;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  /* CTA FINAL */
+  .cta-final {
+    background: var(--verde-1);
+    color: var(--branco);
+    text-align: center;
+    padding: 64px 28px 70px;
+  }
+  .cta-final .logo-final {
+    font-family: 'Bitter', serif;
+    font-weight: 900;
+    font-size: 26px;
+    margin-bottom: 18px;
+  }
+  .cta-final .logo-final span { color: var(--verde-claro); }
+  .cta-final h2 { color: var(--branco); font-size: 30px; }
+  .cta-final p { color: rgba(250,250,247,0.8); font-size: 15px; margin-bottom: 30px; }
+
+  .btn-whats {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--verde-claro);
+    color: var(--texto);
+    font-weight: 800;
+    font-size: 17px;
+    padding: 18px 34px;
+    border-radius: 44px;
+    text-decoration: none;
+  }
+
+  /* BOTAO FLUTUANTE */
+  .flutuante {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    background: #25D366;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    z-index: 50;
+    text-decoration: none;
+  }
+
+  footer {
+    text-align: center;
+    padding: 26px 20px 34px;
+    background: var(--verde-1);
+    color: rgba(250,250,247,0.45);
+    font-size: 12px;
+  }
+</style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="marca">Terreno <span>Lontras</span></div>
+    <div class="eyebrow">Lontras · Santa Catarina</div>
+    <h1>Seu refúgio a 5 km do centro</h1>
+    <p class="sub">4.000 m² de terreno plano, limpo e pronto pra construir a casa dos seus sonhos ou sua chácara de descanso.</p>
+    <div class="badges" style="margin-top:26px;">
+      <div class="badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21h16"/><path d="M5 21V9a7 7 0 0 1 14 0v12"/><path d="M12 2v3"/></svg>
+        4.000 m²
+      </div>
+      <div class="badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        5 km do centro
+      </div>
+      <div class="badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        Energia instalada
+      </div>
+    </div>
+  </div>
+
+  <!-- VIDEO -->
+  <section class="video-section">
+    <div class="eyebrow-sec">Conheça de perto</div>
+    <h2>Um giro pelo terreno</h2>
+    <p>Gravamos um vídeo andando pelo terreno pra você ver de verdade o tamanho, o acesso e a vista — sem segredo, é isso que você vai encontrar lá.</p>
+    <video controls playsinline preload="metadata" poster="fotos/foto-01-vista.jpg">
+      <source src="video-terreno.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <!-- GALERIA -->
+  <section class="galeria-section">
+    <div class="eyebrow-sec">Fotos</div>
+    <h2>O terreno em detalhes</h2>
+    <div class="regua"></div>
+    <div class="galeria-grid">
+      <a href="fotos/foto-01-vista.jpg" target="_blank"><img src="fotos/foto-01-vista.jpg" alt="Vista ampla do terreno em Lontras"></a>
+      <a href="fotos/foto-04-area-demarcada.jpg" target="_blank"><img src="fotos/foto-04-area-demarcada.jpg" alt="Área plana e limpa do terreno"></a>
+      <a href="fotos/foto-02-acesso.jpg" target="_blank"><img src="fotos/foto-02-acesso.jpg" alt="Acesso de carro até o terreno"></a>
+      <a href="fotos/foto-03-terreno.jpg" target="_blank"><img src="fotos/foto-03-terreno.jpg" alt="Terreno com vista para as montanhas"></a>
+    </div>
+  </section>
+
+  <!-- INFO -->
+  <section class="info-section">
+    <div class="eyebrow-sec">Por que esse terreno</div>
+    <h2>Tudo pronto pra você construir</h2>
+    <div class="regua"></div>
+    <div class="info-lista">
+      <div class="info-item">
+        <div class="icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20"/><path d="M5 12a7 7 0 0 1 14 0"/></svg></div>
+        <div class="txt"><strong>Plano e limpo</strong><span>Terreno já preparado, sem mato e sem desnível — pronto pra começar a construir quando você quiser.</span></div>
+      </div>
+      <div class="info-item">
+        <div class="icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+        <div class="txt"><strong>Energia já instalada</strong><span>Poste de energia no local há vários anos — sem custo extra de ligação.</span></div>
+      </div>
+      <div class="info-item">
+        <div class="icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M5 17H3v-6l2-5h9l4 5h1a2 2 0 0 1 2 2v4h-2"/><path d="M9 17h6"/></svg></div>
+        <div class="txt"><strong>Acesso fácil</strong><span>Carro chega até o terreno sem dificuldade. Ônibus escolar passa bem na frente.</span></div>
+      </div>
+      <div class="info-item">
+        <div class="icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12c2-3 4-4 6-4s4 1 6 4 4 4 6 4 4-1 6-4"/><path d="M2 18c2-3 4-4 6-4s4 1 6 4 4 4 6 4 4-1 6-4"/></svg></div>
+        <div class="txt"><strong>Córrego nos fundos</strong><span>Passa um córrego na parte de trás do terreno — dá até pra pensar numa lagoa.</span></div>
+      </div>
+      <div class="info-item">
+        <div class="icone"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 3l9 6.5V21H3z"/><path d="M9 21v-6h6v6"/></svg></div>
+        <div class="txt"><strong>Ideal pra chácara ou casa de descanso</strong><span>Espaço de sobra pra construir seu refúgio ou o descanso da família fora da cidade.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRECO -->
+  <section class="preco-section">
+    <div class="eyebrow-sec">Investimento</div>
+    <div class="preco-valor">R$ 180.000</div>
+    <div class="preco-obs">Aceita proposta e aceita carro como parte do pagamento. Fala direto com a gente pra combinar as condições.</div>
+    <a href="https://wa.me/5547992252408?text=Oi%2C%20Hamilton!%20Vi%20o%20terreno%20em%20Lontras%20e%20quero%20saber%20mais." class="btn-whats" style="background:var(--verde-1); color:var(--branco);">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.2-.4.1-.2 0-.3 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3 4.8 4.3 2.8 1.2 2.8.8 3.3.8.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l4.9-1.3A10 10 0 1 0 12 2z"/></svg>
+      Falar com Hamilton
+    </a>
+  </section>
+
+  <!-- LOCALIZACAO -->
+  <section class="local-section">
+    <div class="eyebrow-sec">Onde fica</div>
+    <h2>Lontras, Santa Catarina</h2>
+    <div class="regua"></div>
+    <div class="mapa-frame">
+      <iframe src="https://www.google.com/maps?q=-27.2044455,-49.5476281&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+    <div class="endereco">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      A 5 km do centro de Lontras/SC — acesso de carro
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <div class="cta-final">
+    <div class="logo-final">Terreno <span>Lontras</span></div>
+    <h2>Vem ver de perto</h2>
+    <p>4.000 m², R$ 180.000, aceita proposta.</p>
+    <a href="https://wa.me/5547992252408?text=Oi%2C%20Hamilton!%20Vi%20o%20terreno%20em%20Lontras%20e%20quero%20saber%20mais." class="btn-whats">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.2-.4.1-.2 0-.3 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3 4.8 4.3 2.8 1.2 2.8.8 3.3.8.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l4.9-1.3A10 10 0 1 0 12 2z"/></svg>
+      (47) 99225-2408
+    </a>
+  </div>
+
+  <footer>Terreno Lontras · 4.000 m² · Lontras, SC</footer>
+
+  <!-- BOTAO FLUTUANTE -->
+  <a class="flutuante" href="https://wa.me/5547992252408?text=Oi%2C%20Hamilton!%20Vi%20o%20terreno%20em%20Lontras%20e%20quero%20saber%20mais." aria-label="Falar no WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.5-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.2-.4.1-.2 0-.3 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3 4.8 4.3 2.8 1.2 2.8.8 3.3.8.5 0 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l4.9-1.3A10 10 0 1 0 12 2z"/></svg>
+  </a>
+
+</body>
+</html>
