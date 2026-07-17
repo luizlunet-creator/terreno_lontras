@@ -5,6 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Terreno em Lontras/SC — 4.000 m² | Chácara pronta pra construir</title>
 <meta name="description" content="Terreno de 4.000 m² em Lontras/SC, plano, limpo e pronto pra construir. 5 km do centro, acesso fácil, energia já instalada. R$ 180.000, aceita proposta e carro na negociação.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Terreno em Lontras/SC — 4.000 m² | Chácara pronta pra construir">
+<meta property="og:description" content="Terreno de 4.000 m² em Lontras/SC, plano, limpo e pronto pra construir. 5 km do centro, acesso fácil, energia já instalada. R$ 180.000, aceita proposta e carro na negociação.">
+<meta property="og:image" content="https://luizlunet-creator.github.io/terreno_lontras/site/fotos/capa-compartilhamento.jpg">
+<meta property="og:url" content="https://luizlunet-creator.github.io/terreno_lontras/site/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Terreno em Lontras/SC — 4.000 m²">
+<meta name="twitter:description" content="4.000 m², plano e limpo, 5 km do centro. R$ 180.000, aceita proposta.">
+<meta name="twitter:image" content="https://luizlunet-creator.github.io/terreno_lontras/site/fotos/capa-compartilhamento.jpg">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -202,8 +213,28 @@
     border-radius: 14px;
     overflow: hidden;
     border: 1px solid #e2e2da;
+    position: relative;
+    display: block;
+    text-decoration: none;
   }
-  .mapa-frame iframe { width: 100%; height: 260px; border: 0; display: block; }
+  .mapa-frame img { width: 100%; height: 280px; object-fit: cover; display: block; }
+  .mapa-frame .abrir-maps {
+    position: absolute;
+    bottom: 14px;
+    left: 14px;
+    right: 14px;
+    background: var(--verde-1);
+    color: var(--branco);
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    padding: 13px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
   .endereco {
     margin-top: 16px;
     font-size: 15px;
@@ -362,9 +393,13 @@
     <div class="eyebrow-sec">Onde fica</div>
     <h2>Lontras, Santa Catarina</h2>
     <div class="regua"></div>
-    <div class="mapa-frame">
-      <iframe src="https://www.google.com/maps?q=-27.2044455,-49.5476281&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-    </div>
+    <a class="mapa-frame" href="https://maps.app.goo.gl/zYxn84ScCH1tj2GK7" target="_blank" rel="noopener">
+      <img src="fotos/mapa-satelite.jpg" alt="Localização do terreno em Lontras, vista de satélite">
+      <div class="abrir-maps">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Abrir no Google Maps
+      </div>
+    </a>
     <div class="endereco">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
       A 5 km do centro de Lontras/SC — acesso de carro
